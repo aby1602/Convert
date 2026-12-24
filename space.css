@@ -1,0 +1,21 @@
+body.dark{--bg:#06081a;--ink:#fafaff;--gray:#c4c6e3;--purple:#b9a6ff;--edge:#989af439;--tint:#141638}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.12}
+.dark #sky{opacity:1}
+header{border:0;padding-top:6px}strong.row{font-size:25px;font-weight:740;letter-spacing:-1.2px;gap:8px;background:none}
+.dark #theme,.dark .tile,.dark #queue .row{background:linear-gradient(120deg,#202449be,#10132ed9);backdrop-filter:blur(15px)}
+main{max-width:898px;padding-top:clamp(34px,6vh,80px)}
+h1{font-size:clamp(40px,5.5vw,74px);font-weight:720}
+.dark h1 em{background:linear-gradient(105deg,#a5dfff,#b7a3ff 52%,#efaaff);color:transparent;background-clip:text}
+.dark #box{background:radial-gradient(ellipse at 50% 0,#403577aa,transparent 72%),linear-gradient(115deg,#141936d9,#161332d4);border:1px solid #b5a3ff69;box-shadow:0 20px 80px #0504186b,inset 0 1px #ffffff15,0 0 60px #6134fc26;backdrop-filter:blur(9px)}
+.dark #box:before{content:'';position:absolute;inset:12px;border:1px dashed #bfb0ff52;border-radius:16px;pointer-events:none}
+.dark #box.hover{border-color:white;background:#392771}
+.art{filter:drop-shadow(0 0 22px #a794ff42);margin-bottom:18px}
+.dark .paper:before{background:linear-gradient(45deg,#cbcbed 49%,#30295b 51%)}
+.primary,.download{border-radius:14px;background:linear-gradient(115deg,#614efe,#994fff);box-shadow:inset 0 1px 2px #fff7,0 6px 27px #7048ff52;color:white!important}
+.download{padding:13px 22px;font-size:16px;font-weight:620}.download:hover{filter:brightness(1.15)}
+.actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.dark .tile:hover{border-color:#b391ff;background:#292552}
+.dark i{background:color-mix(in srgb,currentColor 20%,transparent);filter:brightness(1.4) saturate(.84)}
+.dark #error{color:#ffb6c5}.dark dialog{background:#11132d;border:1px solid var(--edge)}
+.line{margin-top:40px}.tile{padding:16px}#box{min-height:310px}
+@media(max-width:720px){.actions{width:100%;order:5;justify-content:center}.tile{padding:12px 8px}#box{padding:28px 18px}header{padding:0 16px}p{max-width:340px;margin:14px auto 26px}#trust{font-size:13px}.line{margin-top:35px}.dark h1{text-shadow:0 3px 20px #16132b33}}
